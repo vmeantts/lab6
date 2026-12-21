@@ -76,3 +76,7 @@ public class Main {
         System.out.println("\ndir1 успешно удалена!");
     }
 }
+
+
+
+// Лабораторная работа №6
